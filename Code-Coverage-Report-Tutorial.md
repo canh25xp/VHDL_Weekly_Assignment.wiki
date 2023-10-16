@@ -55,7 +55,7 @@ Note : Type the following command in transcript window. To open transcript windo
 ```
 cd C:/Users/Admin/Documents/Verilog/Coverage
 ```
-Note : You have to using the forward slash "/" or double backward slash "\\".
+Note : You have to using the forward slash "/" or double backward slash "\\"
 
 3. Create new library and map the library. Go to File>New>Library... Alternatively, using the vlib and vmap command :
 
